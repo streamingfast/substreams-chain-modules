@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "amphor-substreams"
+name = "amphor"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -38,7 +38,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
 
 [[package]]
-name = "aqua-patina-substreams"
+name = "aqua-patina"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -52,7 +52,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "aspida-substreams"
+name = "aspida"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -72,7 +72,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
 
 [[package]]
-name = "bancor-v3-substreams"
+name = "bancor-v3"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -92,7 +92,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6"
 
 [[package]]
-name = "benqi-staked-avax-substreams"
+name = "benqi-staked-avax"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -145,7 +145,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "bob-fusion-substreams"
+name = "bob-fusion"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -209,7 +209,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
-name = "chainlink_staking_substreams"
+name = "chainlink_staking"
 version = "0.1.0"
 dependencies = [
  "buffa",
@@ -221,7 +221,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "coinbase-wrapped-staked-eth-substreams"
+name = "coinbase-wrapped-staked-eth"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -235,7 +235,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "compound_v3_substreams"
+name = "compound_v3"
 version = "0.1.0"
 dependencies = [
  "buffa",
@@ -248,7 +248,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "convex-finance-substreams"
+name = "convex-finance"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -280,7 +280,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "creth2-substreams"
+name = "creth2"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -310,7 +310,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "cryptopunks_substreams"
+name = "cryptopunks"
 version = "0.1.0"
 dependencies = [
  "buffa",
@@ -322,7 +322,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "cygnus-finance-substreams"
+name = "cygnus-finance"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -367,7 +367,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "deq-substreams"
+name = "deq"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -391,7 +391,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "dinero-pxeth-substreams"
+name = "dinero-pxeth"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -405,7 +405,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "eigenlayer_substreams"
+name = "eigenlayer"
 version = "0.1.0"
 dependencies = [
  "buffa",
@@ -418,34 +418,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "eigenpie-substreams"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "buffa",
- "hex",
- "hex-literal 0.4.1",
- "num-bigint",
- "substreams",
- "substreams-database-change",
- "substreams-ethereum",
-]
-
-[[package]]
-name = "etherfi_substreams"
-version = "0.1.0"
-dependencies = [
- "buffa",
- "hex",
- "hex-literal 0.4.1",
- "num-bigint",
- "substreams",
- "substreams-database-change",
- "substreams-ethereum",
-]
-
-[[package]]
-name = "euler-finance-substreams"
+name = "eigenpie"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -459,7 +432,34 @@ dependencies = [
 ]
 
 [[package]]
-name = "flat-money-substreams"
+name = "etherfi"
+version = "0.1.0"
+dependencies = [
+ "buffa",
+ "hex",
+ "hex-literal 0.4.1",
+ "num-bigint",
+ "substreams",
+ "substreams-database-change",
+ "substreams-ethereum",
+]
+
+[[package]]
+name = "euler-finance"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "buffa",
+ "hex",
+ "hex-literal 0.4.1",
+ "num-bigint",
+ "substreams",
+ "substreams-database-change",
+ "substreams-ethereum",
+]
+
+[[package]]
+name = "flat-money"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -489,7 +489,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d9c4f5dac5e15c24eb999c26181a6ca40b39fe946cbe4c263c7209467bc83af2"
 
 [[package]]
-name = "frax-ether-staking-substreams"
+name = "frax-ether-staking"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -502,21 +502,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "friend-tech-substreams"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "buffa",
- "hex",
- "hex-literal 0.4.1",
- "num-bigint",
- "substreams",
- "substreams-database-change",
- "substreams-ethereum",
-]
-
-[[package]]
-name = "fx-protocol-substreams"
+name = "friend-tech"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -530,7 +516,21 @@ dependencies = [
 ]
 
 [[package]]
-name = "gaurda-staking-substreams"
+name = "fx-protocol"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "buffa",
+ "hex",
+ "hex-literal 0.4.1",
+ "num-bigint",
+ "substreams",
+ "substreams-database-change",
+ "substreams-ethereum",
+]
+
+[[package]]
+name = "gaurda-staking"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -554,7 +554,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "geode-substreams"
+name = "geode"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -568,7 +568,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "gogopool-substreams"
+name = "gogopool"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -582,7 +582,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "gudchain-substreams"
+name = "gudchain"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -630,7 +630,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6fe2267d4ed49bc07b63801559be28c718ea06c4738b7a03c94df7386d2cde46"
 
 [[package]]
-name = "hord-fi-substreams"
+name = "hord-fi"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -644,7 +644,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "hyperlock-finance-substreams"
+name = "hyperlock-finance"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -658,7 +658,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "inception-substreams"
+name = "inception"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -672,7 +672,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "inverse-finance-substreams"
+name = "inverse-finance"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -738,7 +738,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "kelp-dao-substreams"
+name = "kelp-dao"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -752,7 +752,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "kernel-protocol-substreams"
+name = "kernel-protocol"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -766,7 +766,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "klimadao-substreams"
+name = "klimadao"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -792,7 +792,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 
 [[package]]
-name = "lido_substreams"
+name = "lido"
 version = "0.1.0"
 dependencies = [
  "buffa",
@@ -804,7 +804,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "liquid-collective-substreams"
+name = "liquid-collective"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -818,7 +818,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "liquity-substreams"
+name = "liquity"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -838,7 +838,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6"
 
 [[package]]
-name = "looksrare_substreams"
+name = "looksrare"
 version = "0.1.0"
 dependencies = [
  "buffa",
@@ -851,21 +851,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "lybra-finance-substreams"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "buffa",
- "hex",
- "hex-literal 0.4.1",
- "num-bigint",
- "substreams",
- "substreams-database-change",
- "substreams-ethereum",
-]
-
-[[package]]
-name = "m0-power-substreams"
+name = "lybra-finance"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -879,7 +865,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "mantle-staked-eth-substreams"
+name = "m0-power"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -893,7 +879,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "maple-finance-v2-substreams"
+name = "mantle-staked-eth"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -907,7 +893,21 @@ dependencies = [
 ]
 
 [[package]]
-name = "matrixdock-substreams"
+name = "maple-finance-v2"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "buffa",
+ "hex",
+ "hex-literal 0.4.1",
+ "num-bigint",
+ "substreams",
+ "substreams-database-change",
+ "substreams-ethereum",
+]
+
+[[package]]
+name = "matrixdock"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -927,7 +927,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
-name = "mev-protocol-substreams"
+name = "mev-protocol"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -951,7 +951,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "morpho_blue_substreams"
+name = "morpho_blue"
 version = "0.1.0"
 dependencies = [
  "buffa",
@@ -998,7 +998,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
-name = "ora-protocol-substreams"
+name = "ora-protocol"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1012,7 +1012,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "origin-ether-substreams"
+name = "origin-ether"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1035,7 +1035,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "paxos-gold-substreams"
+name = "paxos-gold"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1091,7 +1091,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "polymarket_fills_substreams"
+name = "polymarket_fills"
 version = "0.1.0"
 dependencies = [
  "buffa",
@@ -1102,7 +1102,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "polymarket_pnl_substreams"
+name = "polymarket_pnl"
 version = "0.2.0"
 dependencies = [
  "buffa",
@@ -1130,7 +1130,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "powh3d-substreams"
+name = "powh3d"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1154,7 +1154,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "prime-staked-eth-substreams"
+name = "prime-staked-eth"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1186,7 +1186,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "rari-vaults-substreams"
+name = "rari-vaults"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1229,7 +1229,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4"
 
 [[package]]
-name = "robinhood_stock_tokens_substreams"
+name = "robinhood_stock_tokens"
 version = "0.3.0"
 dependencies = [
  "buffa",
@@ -1240,7 +1240,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "rocket-pool-substreams"
+name = "rocket-pool"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1259,7 +1259,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
-name = "seaport-substreams"
+name = "seaport"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1348,7 +1348,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e"
 
 [[package]]
-name = "slisbnb-substreams"
+name = "slisbnb"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1371,7 +1371,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "solana_idl_history_substreams"
+name = "solana_idl_history"
 version = "0.2.0"
 dependencies = [
  "bs58",
@@ -1384,7 +1384,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "stader-substreams"
+name = "stader"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1398,7 +1398,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "stake-link-liquid-substreams"
+name = "stake-link-liquid"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1412,7 +1412,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "stcelo-substreams"
+name = "stcelo"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1533,7 +1533,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "superfluid_substreams"
+name = "superfluid"
 version = "0.2.3"
 dependencies = [
  "anyhow",
@@ -1548,7 +1548,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "superseed-substreams"
+name = "superseed"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1562,7 +1562,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "suzaku-substreams"
+name = "suzaku"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1576,7 +1576,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "swell-liquid-staking-substreams"
+name = "swell-liquid-staking"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1623,7 +1623,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "tensorplex-substreams"
+name = "tensorplex"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1637,7 +1637,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "tether-gold-substreams"
+name = "tether-gold"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1700,7 +1700,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "tokemak-substreams"
+name = "tokemak"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1738,7 +1738,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7dd6e30e90baa6f72411720665d41d89b9a3d039dc45b8faea1ddd07f617f6af"
 
 [[package]]
-name = "uniswap_v4_substreams"
+name = "uniswap_v4"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1752,7 +1752,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "usual-substreams"
+name = "usual"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1766,7 +1766,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "velodrome_substreams"
+name = "velodrome"
 version = "0.1.0"
 dependencies = [
  "buffa",
@@ -1785,7 +1785,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
 
 [[package]]
-name = "yearn-v2-substreams"
+name = "yearn-v2"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -1799,7 +1799,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "yieldyak-staked-avax-substreams"
+name = "yieldyak-staked-avax"
 version = "0.1.0"
 dependencies = [
  "anyhow",

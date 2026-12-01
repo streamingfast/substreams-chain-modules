@@ -1,0 +1,23 @@
+[package]
+name = "rocket-pool"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+keywords.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+name = "rocket_pool"
+
+[dependencies]
+hex.workspace = true
+hex-literal.workspace = true
+buffa.workspace = true
+substreams.workspace = true
+substreams-database-change.workspace = true
+substreams-ethereum.workspace = true
+
+[build-dependencies]
+anyhow.workspace = true
+substreams-ethereum.workspace = true
